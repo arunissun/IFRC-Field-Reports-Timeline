@@ -1,5 +1,35 @@
 [
   {
+    "id": 18690,
+    "dtype_name": "Flood",
+    "title": "Alto Paraná Floods 11/2026",
+    "visibility_display": "Public",
+    "event_name": "PRY: Flood - 11-2026 - Alto Paraná Floods 11/2026",
+    "is_covid_report": false,
+    "created_at": "2026-11-27T17:14:12.810428Z",
+    "country_name": "Paraguay",
+    "country_iso3": "PRY",
+    "country_id": 134,
+    "lat": -23.442503,
+    "lon": -58.443832,
+    "region_name": "Americas"
+  },
+  {
+    "id": 18689,
+    "dtype_name": "Population Movement",
+    "title": "Humanitarian Response to Increased Migrant Arrivals in El Hierro, Canary Islands",
+    "visibility_display": "RCRC Movement",
+    "event_name": "ESP: Population Movement - 10-2026 - Humanitarian Response to Increased Migrant Arrivals in El Hierro, Canary Islands ",
+    "is_covid_report": false,
+    "created_at": "2026-11-27T14:39:18.324656Z",
+    "country_name": "Spain",
+    "country_iso3": "ESP",
+    "country_id": 159,
+    "lat": 40.463667,
+    "lon": -3.74922,
+    "region_name": "Europe"
+  },
+  {
     "id": 18688,
     "dtype_name": "Flood",
     "title": "BY THAW",
