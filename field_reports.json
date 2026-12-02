@@ -1,5 +1,35 @@
 [
   {
+    "id": 18695,
+    "dtype_name": "Fire",
+    "title": "Kroo Bay Fire",
+    "visibility_display": "IFRC and NS",
+    "event_name": "SLE: Fire - 11-2026 - November 2026 Fire ",
+    "is_covid_report": false,
+    "created_at": "2026-12-01T19:56:26.659068Z",
+    "country_name": "Sierra Leone",
+    "country_iso3": "SLE",
+    "country_id": 152,
+    "lat": 8.460555,
+    "lon": -11.779889,
+    "region_name": "Africa"
+  },
+  {
+    "id": 18694,
+    "dtype_name": "Other",
+    "title": "Severe storm, flooding, gale, and hail in Tupancireta",
+    "visibility_display": "RCRC Movement",
+    "event_name": "BRA: Others - 11-2026 - Severe Storm, flooding, gale, and hail in Tupancireta",
+    "is_covid_report": false,
+    "created_at": "2026-12-01T15:15:57.459753Z",
+    "country_name": "Brazil",
+    "country_iso3": "BRA",
+    "country_id": 35,
+    "lat": -14.235004,
+    "lon": -51.92528,
+    "region_name": "Americas"
+  },
+  {
     "id": 18693,
     "dtype_name": "Population Movement",
     "title": "Bdi: Population Movement-11-2026",
