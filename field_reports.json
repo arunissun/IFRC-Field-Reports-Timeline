@@ -1,5 +1,35 @@
 [
   {
+    "id": 18697,
+    "dtype_name": "Pluvial/Flash Flood",
+    "title": "Heavyrain & Windstorm",
+    "visibility_display": "Public",
+    "event_name": "RWA: Pluvial/Flash Flood - 12-2026 - Heavyrain & Windstorm ",
+    "is_covid_report": false,
+    "created_at": "2026-12-03T11:35:22.607726Z",
+    "country_name": "Rwanda",
+    "country_iso3": "RWA",
+    "country_id": 143,
+    "lat": -1.940278,
+    "lon": 29.873888,
+    "region_name": "Africa"
+  },
+  {
+    "id": 18696,
+    "dtype_name": "Pluvial/Flash Flood",
+    "title": "Heavy rain",
+    "visibility_display": "Public",
+    "event_name": "ISR: Pluvial/Flash Flood - 12-2026 - Heavy rain",
+    "is_covid_report": false,
+    "created_at": "2026-12-02T20:40:07.534770Z",
+    "country_name": "Israel",
+    "country_iso3": "ISR",
+    "country_id": 222,
+    "lat": 31.046051,
+    "lon": 34.851612,
+    "region_name": "Europe"
+  },
+  {
     "id": 18695,
     "dtype_name": "Fire",
     "title": "Kroo Bay Fire",
