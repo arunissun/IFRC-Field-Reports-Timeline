@@ -1,5 +1,20 @@
 [
   {
+    "id": 18725,
+    "dtype_name": "Epidemic",
+    "title": "Yellow fever",
+    "visibility_display": "IFRC and NS",
+    "event_name": "SSD: Epidemic - 12-2026 - Yellow fever ",
+    "is_covid_report": false,
+    "created_at": "2026-12-16T12:03:44.857018Z",
+    "country_name": "South Sudan",
+    "country_iso3": "SSD",
+    "country_id": 290,
+    "lat": 7.331935053362995,
+    "lon": 30.294728071441508,
+    "region_name": "Africa"
+  },
+  {
     "id": 18724,
     "dtype_name": "Flood",
     "title": "Afghanistan Farah Flood 2026",
