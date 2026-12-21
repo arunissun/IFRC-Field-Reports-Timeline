@@ -1,5 +1,35 @@
 [
   {
+    "id": 18736,
+    "dtype_name": "Pluvial/Flash Flood",
+    "title": "Floods in the Río de la Plata Basin and storms caused by El Niño",
+    "visibility_display": "Public",
+    "event_name": "ARG: Flood - 10-2026 - Floods La Plata Basin (NEA and Litoral)",
+    "is_covid_report": false,
+    "created_at": "2026-12-21T13:05:55.217946Z",
+    "country_name": "Argentina",
+    "country_iso3": "ARG",
+    "country_id": 20,
+    "lat": -38.416097,
+    "lon": -63.616672,
+    "region_name": "Americas"
+  },
+  {
+    "id": 18735,
+    "dtype_name": "Earthquake",
+    "title": "Türkiye – Van Muradiye Earthquake",
+    "visibility_display": "Public",
+    "event_name": "TUR: Earthquake - 12-2026 - Türkiye – Van Muradiye Earthquake ",
+    "is_covid_report": false,
+    "created_at": "2026-12-21T07:48:07.178534Z",
+    "country_name": "Türkiye",
+    "country_iso3": "TUR",
+    "country_id": 174,
+    "lat": 38.963745,
+    "lon": 35.243322,
+    "region_name": "Europe"
+  },
+  {
     "id": 18734,
     "dtype_name": "Flood",
     "title": "PSE: Flood - 12-2026 - Flood",
@@ -46,10 +76,10 @@
   },
   {
     "id": 18731,
-    "dtype_name": "Other",
+    "dtype_name": "Cyclone",
     "title": "Tornado",
     "visibility_display": "RCRC Movement",
-    "event_name": "CHL: Others - 12-2026 - Tornado",
+    "event_name": "CHL: Cyclone - 12-2026 - Tornado",
     "is_covid_report": false,
     "created_at": "2026-12-20T00:52:58.903173Z",
     "country_name": "Chile",
