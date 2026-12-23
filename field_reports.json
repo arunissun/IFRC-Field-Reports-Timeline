@@ -1,5 +1,35 @@
 [
   {
+    "id": 18741,
+    "dtype_name": "Flood",
+    "title": "Paraguay River floods Cyclone",
+    "visibility_display": "Public",
+    "event_name": "PRY: Flood - 12-2026 - floods in riverside areas of Asuncion",
+    "is_covid_report": false,
+    "created_at": "2026-12-23T19:05:37.696972Z",
+    "country_name": "Paraguay",
+    "country_iso3": "PRY",
+    "country_id": 134,
+    "lat": -23.442503,
+    "lon": -58.443832,
+    "region_name": "Americas"
+  },
+  {
+    "id": 18740,
+    "dtype_name": "Complex Emergency",
+    "title": "Afghanistan Complex emergency 2026",
+    "visibility_display": "Public",
+    "event_name": "AFG: Complex Emergency - 12-2026 - Afghanistan Complex emergency 2026 ",
+    "is_covid_report": false,
+    "created_at": "2026-12-23T16:13:45.749793Z",
+    "country_name": "Afghanistan",
+    "country_iso3": "AFG",
+    "country_id": 14,
+    "lat": 33.93911,
+    "lon": 67.709953,
+    "region_name": "Asia Pacific"
+  },
+  {
     "id": 18739,
     "dtype_name": "Pluvial/Flash Flood",
     "title": "Flooding by ENSO",
