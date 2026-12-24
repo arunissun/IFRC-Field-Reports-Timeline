@@ -1,5 +1,20 @@
 [
   {
+    "id": 18742,
+    "dtype_name": "Flood",
+    "title": "Flooding caused by torrential rains",
+    "visibility_display": "Public",
+    "event_name": "COG: Flood - 12-2026 - Flooding caused by torrential rains",
+    "is_covid_report": false,
+    "created_at": "2026-12-24T18:20:47.333099Z",
+    "country_name": "Congo",
+    "country_iso3": "COG",
+    "country_id": 184,
+    "lat": -0.228021,
+    "lon": 15.827659,
+    "region_name": "Africa"
+  },
+  {
     "id": 18741,
     "dtype_name": "Flood",
     "title": "Paraguay River floods Cyclone",
@@ -124,7 +139,7 @@
     "dtype_name": "Epidemic",
     "title": "Dengue outbreak",
     "visibility_display": "Public",
-    "event_name": "DOM: Epidemic - 12-2026 - República Dominicana: Alerta Inminente de Brote de Dengue (DENV-2) - diciembre 2026 ",
+    "event_name": "DOM: Epidemic - 12-2026 - República Dominicana: Alerta Inminente de Brote de Dengue (DENV-2) - diciembre 2026",
     "is_covid_report": false,
     "created_at": "2026-12-20T04:55:46.276527Z",
     "country_name": "Dominican Republic",
@@ -274,7 +289,7 @@
     "dtype_name": "Epidemic",
     "title": "República Dominicana: Alerta Inminente de Brote de Dengue (DENV-2) - diciembre 2026",
     "visibility_display": "Public",
-    "event_name": "DOM: Epidemic - 12-2026 - República Dominicana: Alerta Inminente de Brote de Dengue (DENV-2) - diciembre 2026 ",
+    "event_name": "DOM: Epidemic - 12-2026 - República Dominicana: Alerta Inminente de Brote de Dengue (DENV-2) - diciembre 2026",
     "is_covid_report": false,
     "created_at": "2026-12-15T23:29:43.788364Z",
     "country_name": "Dominican Republic",
